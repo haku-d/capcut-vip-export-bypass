@@ -9,17 +9,13 @@ so re-run it after each CapCut restart.
 
 ## Demo
 
-| Before                                                                                                                                                                                                                                                                                                                                                                              | After                                                                                                                                                                                                                                                                                                                                                                       |
-| :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Stock CapCut — the Pro export gate stops the export                                                                                                                                                                                                                                                                                                                                 | Same project, patched with `apply-all.cmd` — the export completes                                                                                                                                                                                                                                                                                                           |
-| <video controls width="100%" title="CapCut export blocked by the Pro export gate" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/before-export.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/docs/videos/before-export.mp4">Download the video</a>.</video> | <video controls width="100%" title="Export completes after the patch is applied" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/after-export.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/after-export.mp4">Download the video</a>.</video> |
+### Before
 
-The patcher reporting each site's state:
+<video controls width="720" title="apply-all.cmd running in a terminal" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/before.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/before.mp4">Download the video</a>.</video>
 
-<video controls width="720" title="apply-all.cmd running in a terminal" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/patcher-run.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/patcher-run.mp4">Download the video</a>.</video>
+## After
 
-> Video sources point at `videos/`. Replace `haku-d` with the
-> repository owner, then drop the `.mp4` files into `videos/`.
+<video controls width="720" title="apply-all.cmd running in a terminal" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/after.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/after.mp4">Download the video</a>.</video>
 
 ---
 
