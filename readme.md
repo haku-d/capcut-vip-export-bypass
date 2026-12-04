@@ -11,11 +11,11 @@ so re-run it after each CapCut restart.
 
 ### Before
 
-<video controls width="720" title="apply-all.cmd running in a terminal" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/before.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/before.mp4">Download the video</a>.</video>
+[Watch the before demo](videos/before.mp4)
 
-## After
+### After
 
-<video controls width="720" title="apply-all.cmd running in a terminal" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/after.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/videos/after.mp4">Download the video</a>.</video>
+[Watch the after demo](videos/after.mp4)
 
 ---
 
