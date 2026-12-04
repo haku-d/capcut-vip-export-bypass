@@ -9,17 +9,17 @@ so re-run it after each CapCut restart.
 
 ## Demo
 
-| Before | After |
-|:--|:--|
-| Stock CapCut — the Pro export gate stops the export | Same project, patched with `apply-all.cmd` — the export completes |
-| <video controls width="100%" title="CapCut export blocked by the Pro export gate" src="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/capcut-export-patcher/main/docs/videos/before-export.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/capcut-export-patcher/main/docs/videos/before-export.mp4">Download the video</a>.</video> | <video controls width="100%" title="Export completes after the patch is applied" src="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/capcut-export-patcher/main/docs/videos/after-export.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/capcut-export-patcher/main/docs/videos/after-export.mp4">Download the video</a>.</video> |
+| Before                                                                                                                                                                                                                                                                                                                                                                                   | After                                                                                                                                                                                                                                                                                                                                                                                 |
+| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Stock CapCut — the Pro export gate stops the export                                                                                                                                                                                                                                                                                                                                      | Same project, patched with `apply-all.cmd` — the export completes                                                                                                                                                                                                                                                                                                                     |
+| <video controls width="100%" title="CapCut export blocked by the Pro export gate" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/docs/videos/before-export.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/docs/videos/before-export.mp4">Download the video</a>.</video> | <video controls width="100%" title="Export completes after the patch is applied" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/docs/videos/after-export.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/docs/videos/after-export.mp4">Download the video</a>.</video> |
 
 The patcher reporting each site's state:
 
-<video controls width="720" title="apply-all.cmd running in a terminal" src="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/capcut-export-patcher/main/docs/videos/patcher-run.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/capcut-export-patcher/main/docs/videos/patcher-run.mp4">Download the video</a>.</video>
+<video controls width="720" title="apply-all.cmd running in a terminal" src="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/docs/videos/patcher-run.mp4">Your browser does not support the video tag. <a href="https://raw.githubusercontent.com/haku-d/capcut-vip-export-bypass/main/docs/videos/patcher-run.mp4">Download the video</a>.</video>
 
-> Video sources point at `docs/videos/`. Replace `YOUR-GITHUB-USERNAME` with the
-> repository owner, then drop the `.mp4` files into `docs/videos/`.
+> Video sources point at `videos/`. Replace `haku-d` with the
+> repository owner, then drop the `.mp4` files into `videos/`.
 
 ---
 
@@ -59,23 +59,23 @@ require that build's `VECreator.dll` to derive and verify.
    - Right-click `apply-all.ps1` &rarr; **Run with PowerShell**.
 3. Optional one-shots (run from a Command Prompt in this folder):
 
-   | Command | Effect |
-   |:--|:--|
-   | `apply-all.cmd -VerifyOnly` | only report each site's state, no writes |
-   | `apply-all.cmd -Restore` | undo the patch (write original bytes back) |
-   | `apply-all.cmd -BuildId 9.9.0.4252` | force a specific mapped build |
+   | Command                             | Effect                                     |
+   | :---------------------------------- | :----------------------------------------- |
+   | `apply-all.cmd -VerifyOnly`         | only report each site's state, no writes   |
+   | `apply-all.cmd -Restore`            | undo the patch (write original bytes back) |
+   | `apply-all.cmd -BuildId 9.9.0.4252` | force a specific mapped build              |
 
 ---
 
 ## Files
 
-| File | Purpose |
-|:--|:--|
-| `apply-all.ps1` | the patcher/verifier (multi-version, driven by the mapping) |
-| `apply-all.cmd` | double-click wrapper for `apply-all.ps1` |
-| `run.cmd` | double-click wrapper: close &rarr; relaunch &rarr; patch |
-| `patch-mappings.json` | per-build patch registry (edit to add new builds) |
-| `measure-app.ps1` | prints the installed `VECreator.dll` version/size/hash |
+| File                  | Purpose                                                     |
+| :-------------------- | :---------------------------------------------------------- |
+| `apply-all.ps1`       | the patcher/verifier (multi-version, driven by the mapping) |
+| `apply-all.cmd`       | double-click wrapper for `apply-all.ps1`                    |
+| `run.cmd`             | double-click wrapper: close &rarr; relaunch &rarr; patch    |
+| `patch-mappings.json` | per-build patch registry (edit to add new builds)           |
+| `measure-app.ps1`     | prints the installed `VECreator.dll` version/size/hash      |
 
 ---
 
@@ -92,17 +92,17 @@ require that build's `VECreator.dll` to derive and verify.
 
 ## Exit codes
 
-| Code | Meaning |
-|--:|:--|
-| 0 | ok |
-| 1 | a patch site failed |
-| 2 | not 64-bit PowerShell |
-| 3 | CapCut not found (and auto-start path not found) |
-| 4 | `VECreator.dll` did not load in time |
-| 5 | `OpenProcess` failed (likely needs Administrator) |
-| 6 | could not close CapCut for `-Restart` |
-| 7 | unsupported `VECreator.dll` build (nothing written) |
-| 8 | mapping file missing or invalid |
+| Code | Meaning                                             |
+| ---: | :-------------------------------------------------- |
+|    0 | ok                                                  |
+|    1 | a patch site failed                                 |
+|    2 | not 64-bit PowerShell                               |
+|    3 | CapCut not found (and auto-start path not found)    |
+|    4 | `VECreator.dll` did not load in time                |
+|    5 | `OpenProcess` failed (likely needs Administrator)   |
+|    6 | could not close CapCut for `-Restart`               |
+|    7 | unsupported `VECreator.dll` build (nothing written) |
+|    8 | mapping file missing or invalid                     |
 
 ---
 
