@@ -11,11 +11,11 @@ so re-run it after each CapCut restart.
 
 ### Before
 
-[Watch the before demo](videos/before.mp4)
+![Before demo: export blocked by the Pro gate](videos/before.gif)
 
 ### After
 
-[Watch the after demo](videos/after.mp4)
+![After demo: export completes](videos/after.gif)
 
 ---
 
