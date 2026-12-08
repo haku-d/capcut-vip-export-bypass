@@ -102,12 +102,12 @@ require that build's `VECreator.dll` to derive and verify.
 
 ---
 
-## Support / full script
+## ☕ Support the Project & Get the Full Script
 
-If this copy is missing something you need, or you want the full script, you can
-support the project and get it sent back to you here:
+If you find this project helpful and would like access to the full script, consider supporting my work by buying me a cup of coffee. Your support helps me continue improving and developing new features.
 
-**https://buymeacoffee.com/hakud**
+**[Buy me a coffee](https://buymeacoffee.com/hakud)**
 
-Please leave your email address when you get in touch, and the full script will
-be sent back to you directly.
+Simply leave your email address when you make your contribution, and I'll send the full script directly to your inbox.
+
+Thank you for your support. Every cup of coffee makes a difference!
