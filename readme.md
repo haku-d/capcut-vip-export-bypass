@@ -47,13 +47,11 @@ require that build's `VECreator.dll` to derive and verify.
 
 ## Usage
 
-1. Extract this folder somewhere.
-2. Do one of:
-   - Double-click `apply-all.cmd` &rarr; patch running CapCut (starts it if closed).
-   - Double-click `run.cmd` &rarr; close CapCut (graceful, then force after 20s),
-     relaunch, and patch in one go.
-   - Right-click `apply-all.ps1` &rarr; **Run with PowerShell**.
-3. Optional one-shots (run from a Command Prompt in this folder):
+1. Rename `scripts/capcut-export-patcher-9.9.0.4252.cc` to
+   `scripts/capcut-export-patcher-9.9.0.4252.zip`, then extract the ZIP somewhere.
+2. Make sure CapCut is already installed.
+3. Double-click `restart` to restart CapCut and apply the patch.
+4. Optional one-shots (run from a Command Prompt in the extracted folder):
 
    | Command                             | Effect                                     |
    | :---------------------------------- | :----------------------------------------- |
@@ -83,6 +81,12 @@ require that build's `VECreator.dll` to derive and verify.
   a false "network error" once).
 - If an "unsupported build" message appears, this CapCut version is not mapped.
   Run `measure-app.ps1` and report the printed version/hash to add support.
+
+## macOS Version
+
+A macOS version is also available for a small fee. To get in touch, email
+[2tymotthang@gmail.com](mailto:2tymotthang@gmail.com) or use the support link
+below.
 
 ---
 
