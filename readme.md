@@ -47,8 +47,7 @@ require that build's `VECreator.dll` to derive and verify.
 
 ## Usage
 
-1. Rename `scripts/capcut-export-patcher-9.9.0.4252.cc` to
-   `scripts/capcut-export-patcher-9.9.0.4252.zip`, then extract the ZIP somewhere.
+1. Extract `scripts/capcut-export-patcher-9.9.0.4252.zip` somewhere.
 2. Make sure CapCut is already installed.
 3. Double-click `restart` to restart CapCut and apply the patch.
 4. Optional one-shots (run from a Command Prompt in the extracted folder):
